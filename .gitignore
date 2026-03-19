@@ -1,0 +1,21 @@
+# =============================================
+#  .gitignore — fermentation-controller
+# =============================================
+
+# Credentials — JANGAN pernah di-commit
+fermentation-controller/config.h
+
+# Arduino build artifacts
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
