@@ -1,9 +1,5 @@
 # fermentation-controller
 
-ESP32-based automated fermentation chamber controller with real-time sensor monitoring, MQTT-driven remote control, and Google Sheets data logging.
-
----
-
 ## Overview
 
 This firmware controls a fermentation chamber using an ESP32. It continuously monitors pH, temperature, and humidity, then actuates relays (heater, fan, solenoid valve, humidifier) to maintain user-defined fermentation profiles. Commands are received via MQTT; telemetry is published every 3 seconds and optionally logged to Google Sheets at a configurable interval.
